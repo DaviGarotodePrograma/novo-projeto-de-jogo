@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bg2csgk57s2kj"]
+
+[ext_resource type="Script" uid="uid://cgsvuvjqrna1y" path="res://personagem.gd" id="1_x2p15"]
+
+[node name="jogo" type="Node2D" unique_id=759601926]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1572630359]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="personagem" type="CharacterBody2D" parent="." unique_id=497766628]
+script = ExtResource("1_x2p15")
+
+[node name="Sprite2D" type="Sprite2D" parent="personagem" unique_id=133157411]
