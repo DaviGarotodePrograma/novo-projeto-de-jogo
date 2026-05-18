@@ -14,3 +14,4 @@ func _physics_process(delta: float) -> void:
 		$imagem.flip_h = true
 
 	move_and_collide(velocidade * delta)
+	int(input("digite a batata"))
